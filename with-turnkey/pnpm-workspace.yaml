@@ -21,6 +21,8 @@ minimumReleaseAgeExclude:
   - sharp@0.35.4
   - postcss@8.5.12
   - postcss@8.5.18
+  # Security fix published less than 7 days ago. Remove after 2026-12-06.
+  - 'cross-spawn@7.1.2'
 
 # Security: force patched transitive versions (Aikido CVE remediation).
 overrides:
@@ -33,11 +35,11 @@ overrides:
   '@turnkey/sdk-browser': '5.16.1'
   # Migrated from the package.json "pnpm" field, which pnpm 11 ignores.
   # Floor at 8.21.1 for the ws memory-exhaustion DoS fixes.
-  'ws@^8.0.0': ^8.21.1
+  'ws@>=8.0.0 <8.23.0': 8.23.0
   # Turnkey's current SDK combination is verified against Next 15.
-  next: '^15.5.28'
+  next: '^15.5.29'
   'uuid@>=11.0.0 <11.1.1': 11.1.1
-  'ws@>=7.0.0 <7.5.11': 7.5.11
+  'ws@>=7.0.0 <7.5.14': 7.5.14
   'brace-expansion@<1.1.21': ^1.1.21
   postcss@<8.5.18: ^8.5.18
   'sharp@<0.35.5': ^0.35.5
@@ -46,6 +48,7 @@ overrides:
   'es-toolkit@>=1.0.0 <1.51.0': ^1.51.0
   'viem@>=2.0.0 <2.21.49': 2.21.49
   'source-map-js@>=1.0.0 <1.2.2': ^1.2.2
+  'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
 # Block git/http/file-protocol subdependencies (pnpm 11 default; set explicitly).
 blockExoticSubdeps: true
 
