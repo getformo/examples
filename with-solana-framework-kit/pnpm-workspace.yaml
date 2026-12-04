@@ -2,13 +2,16 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - "@formo/analytics"
   - postcss@8.5.18
+  # Security fix published less than 7 days ago. Remove after 2026-12-06.
+  - 'cross-spawn@7.1.2'
 overrides:
   postcss@<8.5.18: ^8.5.18
   'brace-expansion@>=1.0.0 <1.1.21': ^1.1.21
   'brace-expansion@>=5.0.0 <5.0.12': ^5.0.12
-  'ws@>=8.0.0 <8.21.1': ^8.21.1
+  'ws@>=8.0.0 <8.23.0': 8.23.0
   'sharp@<0.35.5': ^0.35.5
   'source-map-js@>=1.0.0 <1.2.2': ^1.2.2
+  'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
 blockExoticSubdeps: true
 allowBuilds:
   bufferutil: true
