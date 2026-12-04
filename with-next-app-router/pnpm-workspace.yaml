@@ -53,6 +53,8 @@ minimumReleaseAgeExclude:
   - postcss@8.5.12
   - tar@7.5.21
   - postcss@8.5.18
+  # Security fixes published less than 7 days ago. Remove after 2026-12-06.
+  - 'cross-spawn@6.0.10 || 7.1.2'
 
 # Security: force patched transitive versions (Aikido CVE remediation).
 overrides:
@@ -76,15 +78,15 @@ overrides:
   lodash: '^4.18.1'
   h3: '^1.15.9'
   hono: '^4.13.7'
-  undici: '^7.29.1'
-  next: '^15.5.28'
+  undici: 7.30.1
+  next: '^15.5.29'
   elliptic: '^6.6.1'
   # Keep direct and transitive viem consumers on the reviewed release.
   viem: '2.55.18'
   '@babel/traverse@<7.23.2': 7.23.2
   'uuid@>=8.0.0 <11.1.1': 11.1.1
-  'ws@>=8.0.0 <8.21.1': ^8.21.1
-  'ws@>=7.0.0 <7.5.11': 7.5.11
+  'ws@>=8.0.0 <8.23.0': 8.23.0
+  'ws@>=7.0.0 <7.5.14': 7.5.14
   form-data@<4.0.6: ^4.0.6
   '@tootallnate/once@<2.0.1': ^2.0.1
   ajv@>=7.0.0-alpha.0 <8.18.0: ^8.18.0
@@ -99,7 +101,7 @@ overrides:
   # engines.node documents that narrower supported range. Node 18 reached EOL
   # in April 2025.
   'sharp@<0.35.5': ^0.35.5
-  tar@<7.5.21: ^7.5.21
+  'tar@<7.5.24': 7.5.24
   uuid@<11.1.1: ^11.1.1
   'js-yaml@>=4.0.0 <4.3.2': ^4.3.2
   'es-toolkit@>=1.0.0 <1.51.0': ^1.51.0
@@ -108,6 +110,8 @@ overrides:
   '@walletconnect/utils@>=2.0.0 <2.23.10': 2.23.10
   '@walletconnect/core@>=2.0.0 <2.23.10': 2.23.10
   'source-map-js@>=1.0.0 <1.2.2': ^1.2.2
+  'cross-spawn@>=6.0.0 <6.0.10': 6.0.10
+  'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
 # Block git/http/file-protocol subdependencies (pnpm 11 default; set explicitly).
 blockExoticSubdeps: true
 nodeLinker: hoisted
