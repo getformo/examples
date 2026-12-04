@@ -26,6 +26,8 @@ minimumReleaseAgeExclude:
   - sharp@0.35.4
   - postcss@8.5.12
   - postcss@8.5.18
+  # Security fix published less than 7 days ago. Remove after 2026-12-06.
+  - 'cross-spawn@7.1.2'
 
 # Security: force patched transitive versions (Aikido CVE remediation).
 overrides:
@@ -45,8 +47,8 @@ overrides:
   'js-cookie@<3.0.7': ^3.0.7
   'hono@<4.13.7': ^4.13.7
   'uuid@>=8.0.0 <11.1.1': 11.1.1
-  'ws@>=8.0.0 <8.21.1': ^8.21.1
-  'ws@>=7.0.0 <7.5.11': 7.5.11
+  'ws@>=8.0.0 <8.23.0': 8.23.0
+  'ws@>=7.0.0 <7.5.14': 7.5.14
   form-data@<4.0.6: ^4.0.6
   'brace-expansion@<1.1.21': ^1.1.21
   postcss@<8.5.18: ^8.5.18
@@ -59,6 +61,8 @@ overrides:
   '@walletconnect/utils@>=2.0.0 <2.23.10': 2.23.10
   '@walletconnect/core@>=2.0.0 <2.23.10': 2.23.10
   'source-map-js@>=1.0.0 <1.2.2': ^1.2.2
+  'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
+  'set-cookie-parser@<2.7.3': 2.7.3
 # Block git/http/file-protocol subdependencies (pnpm 11 default; set explicitly).
 blockExoticSubdeps: true
 

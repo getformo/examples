@@ -36,6 +36,8 @@ minimumReleaseAgeExclude:
   - postcss@8.5.18
   - fast-uri@3.1.3
   - undici@7.24.1
+  # Security fix published less than 7 days ago. Remove after 2026-12-06.
+  - 'cross-spawn@7.1.2'
 
 # Security: force patched transitive versions (Aikido CVE remediation).
 #
@@ -60,13 +62,13 @@ overrides:
   # covers <4.2.7, reached through @metamask/sdk's socket.io-client.
   socket.io-parser@<4.2.7: 4.2.7
   'uuid@>=8.0.0 <11.1.1': 11.1.1
-  'ws@>=8.0.0 <8.21.1': ^8.21.1
-  'ws@>=7.0.0 <7.5.11': 7.5.11
+  'ws@>=8.0.0 <8.23.0': 8.23.0
+  'ws@>=7.0.0 <7.5.14': 7.5.14
   'js-yaml@>=3.0.0 <3.15.2': ^3.15.2
   'js-yaml@>=4.0.0 <4.3.2': ^4.3.2
   h3@<1.15.9: ^1.15.9
   undici: '^7.24.1'
-  node-forge@<1.4.0: ^1.4.0
+  'node-forge@<1.4.4': 1.4.4
   '@wagmi/core': '^2.16.4'
   '@xmldom/xmldom@<0.8.15': ^0.8.15
   # GHSA-23hp-3jrh-7fpw (decompression DoS). No patched 6.x line exists, so
@@ -88,6 +90,8 @@ overrides:
   '@walletconnect/sign-client@>=2.0.0 <2.23.10': 2.23.10
   '@walletconnect/utils@>=2.0.0 <2.23.10': 2.23.10
   '@walletconnect/core@>=2.0.0 <2.23.10': 2.23.10
+  'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
+  'source-map-js@>=1.0.0 <1.2.2': 1.2.2
 # Block git/http/file-protocol subdependencies (pnpm 11 default; set explicitly).
 blockExoticSubdeps: true
 

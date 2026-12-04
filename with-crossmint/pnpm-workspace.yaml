@@ -36,6 +36,8 @@ minimumReleaseAgeExclude:
   - postcss@8.5.12
   - postcss@8.5.18
   - valibot@1.4.2
+  # Security fix published less than 7 days ago. Remove after 2026-12-06.
+  - 'cross-spawn@7.1.2'
 # Security: force patched transitive versions (Aikido CVE remediation).
 minimumReleaseAge: 10080
 overrides:
@@ -51,8 +53,8 @@ overrides:
   'js-yaml@>=3.0.0 <3.15.2': ^3.15.2
   'js-yaml@>=4.0.0 <4.3.2': ^4.3.2
   'uuid@>=8.0.0 <11.1.1': 11.1.1
-  'ws@>=8.0.0 <8.21.1': ^8.21.1
-  'ws@>=7.0.0 <7.5.11': 7.5.11
+  'ws@>=8.0.0 <8.23.0': 8.23.0
+  'ws@>=7.0.0 <7.5.14': 7.5.14
   '@metamask/sdk-communication-layer@>=0.16.0 <=0.33.0': ^0.33.1
   '@metamask/sdk@>=0.16.0 <=0.33.0': ^0.33.1
   'brace-expansion@<1.1.21': ^1.1.21
@@ -61,15 +63,21 @@ overrides:
   'sharp@<0.35.5': ^0.35.5
   valibot@<=1.4.1: ^1.4.2
   'qs@>=6.0.0 <6.16.0': ^6.16.0
-  'joi@>=17.0.0 <17.13.8': ^17.13.8
+  'joi@>=17.0.0 <17.13.9': 17.13.9
   'brace-expansion@>=5.0.0 <5.0.12': ^5.0.12
   'compression@>=1.0.0 <1.8.2': ^1.8.2
   'es-toolkit@>=1.0.0 <1.51.0': ^1.51.0
-  'zod@>=4.0.0 <4.5.0': ^4.5.0
+  'zod@>=4.0.0 <4.6.6': 4.6.6
   '@walletconnect/sign-client@>=2.0.0 <2.23.10': 2.23.10
   '@walletconnect/utils@>=2.0.0 <2.23.10': 2.23.10
   '@walletconnect/core@>=2.0.0 <2.23.10': 2.23.10
   'source-map-js@>=1.0.0 <1.2.2': ^1.2.2
+  'body-parser@<1.20.9': 1.20.9
+  'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
+  'follow-redirects@<1.16.2': 1.16.2
+  'launch-editor@<2.14.2': 2.14.2
+  'node-forge@<1.4.4': 1.4.4
+  'ws@>=6.0.0 <6.2.7': 6.2.7
 # Block git/http/file-protocol subdependencies (pnpm 11 default; set explicitly).
 blockExoticSubdeps: true
 # pnpm 11 blocks dependency build scripts by default (strictDepBuilds).

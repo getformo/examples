@@ -25,6 +25,8 @@ minimumReleaseAgeExclude:
   - sharp@0.35.4
   - postcss@8.5.12
   - postcss@8.5.18
+  # Security fix published less than 7 days ago. Remove after 2026-12-06.
+  - 'cross-spawn@7.1.2'
 # Security: force patched transitive versions (Aikido CVE remediation).
 overrides:
   nanoid@<3.3.18: 3.3.18
@@ -42,7 +44,7 @@ overrides:
   hono@<4.12.27: ^4.12.27
   axios@<1.18.0: ^1.18.0
   'uuid@>=8.0.0 <11.1.1': 11.1.1
-  'ws@>=8.0.0 <8.21.1': ^8.21.1
+  'ws@>=8.0.0 <8.23.0': 8.23.0
   'ws@>=7.0.0 <7.5.11': 7.5.11
   form-data@<4.0.6: ^4.0.6
   'brace-expansion@<1.1.21': ^1.1.21
@@ -52,6 +54,7 @@ overrides:
   'brace-expansion@>=5.0.0 <5.0.12': ^5.0.12
   'js-yaml@>=4.0.0 <4.3.2': ^4.3.2
   'source-map-js@>=1.0.0 <1.2.2': ^1.2.2
+  'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
 # Block git/http/file-protocol subdependencies (pnpm 11 default; set explicitly).
 blockExoticSubdeps: true
 

@@ -15,8 +15,9 @@ overrides:
   glob: 13.0.6
   playwright-core: 1.55.1
   tsup: 8.3.5
-  ws: 8.21.3
+  ws: 8.23.0
   'brace-expansion@>=5.0.0 <5.0.12': 5.0.12
+  'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
 
 # Advisories whose only fix is a new major of a transitive dependency that
 # Synpress pins. Forcing the major could break the harness, so they are ignored
