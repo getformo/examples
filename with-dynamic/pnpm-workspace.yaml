@@ -11,6 +11,8 @@ minimumReleaseAgeExclude:
   - bigint-buffer@1.1.6
   - axios@1.18.0
   - hono@4.12.27
+  # Security fix published less than 7 days ago. Remove after 2026-12-06.
+  - 'cross-spawn@7.1.2'
 overrides:
   nanoid@<3.3.18: 3.3.18
   shell-quote@<=1.8.4: 1.10.0
@@ -20,17 +22,20 @@ overrides:
   'axios@<1.20.0': ^1.20.0
   'hono@<4.13.7': ^4.13.7
   'uuid@>=8.0.0 <11.1.1': 11.1.1
-  'ws@>=8.0.0 <8.21.1': ^8.21.1
-  'ws@>=7.0.0 <7.5.11': 7.5.11
+  'ws@>=8.0.0 <8.23.0': 8.23.0
+  'ws@>=7.0.0 <7.5.14': 7.5.14
   'brace-expansion@<1.1.21': ^1.1.21
   'js-yaml@>=4.0.0 <4.3.2': ^4.3.2
-  'sharp@>=0.35.0 <0.35.4': ^0.35.4
+  'sharp@<0.35.5': 0.35.5
   'brace-expansion@>=5.0.0 <5.0.12': ^5.0.12
   'es-toolkit@>=1.0.0 <1.51.0': ^1.51.0
-  'zod@>=4.0.0 <4.5.0': ^4.5.0
+  'zod@>=4.0.0 <4.6.6': 4.6.6
   '@walletconnect/sign-client@>=2.0.0 <2.23.10': 2.23.10
   '@walletconnect/utils@>=2.0.0 <2.23.10': 2.23.10
   '@walletconnect/core@>=2.0.0 <2.23.10': 2.23.10
+  'cross-spawn@>=7.0.0 <7.1.2': 7.1.2
+  'follow-redirects@<1.16.2': 1.16.2
+  'source-map-js@>=1.0.0 <1.2.2': 1.2.2
 # Block git/http/file-protocol subdependencies (pnpm 11 default; set explicitly).
 blockExoticSubdeps: true
 
