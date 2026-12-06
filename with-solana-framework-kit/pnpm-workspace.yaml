@@ -2,8 +2,6 @@ minimumReleaseAge: 10080
 minimumReleaseAgeExclude:
   - "@formo/analytics"
   - postcss@8.5.18
-  # Security fix published less than 7 days ago. Remove after 2026-12-06.
-  - 'cross-spawn@7.1.2'
 overrides:
   postcss@<8.5.18: ^8.5.18
   'brace-expansion@>=1.0.0 <1.1.21': ^1.1.21

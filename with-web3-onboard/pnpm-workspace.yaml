@@ -36,8 +36,6 @@ minimumReleaseAgeExclude:
   - sharp@0.35.4
   - postcss@8.5.12
   - postcss@8.5.18
-  # Security fix published less than 7 days ago. Remove after 2026-12-06.
-  - 'cross-spawn@7.1.2'
 overrides:
   # GHSA-8r9p-f939-6h3c / GHSA-q3jh-wrc6-jgq8 (high), via axios and http-proxy.
   'follow-redirects@<1.16.2': 1.16.2
