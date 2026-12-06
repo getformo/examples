@@ -53,8 +53,6 @@ minimumReleaseAgeExclude:
   - postcss@8.5.12
   - tar@7.5.21
   - postcss@8.5.18
-  # Security fixes published less than 7 days ago. Remove after 2026-12-06.
-  - 'cross-spawn@6.0.10 || 7.1.2'
 
 # Security: force patched transitive versions (Aikido CVE remediation).
 overrides:

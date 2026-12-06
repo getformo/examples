@@ -26,8 +26,6 @@ minimumReleaseAgeExclude:
   - "@angular/platform-browser"
   - "@angular/router"
   - '@hono/node-server@2.0.5'
-  # Security fix published less than 7 days ago. Remove after 2026-12-06.
-  - 'cross-spawn@7.1.2'
 # Security: force patched transitive versions (CVE remediation).
 overrides:
   nanoid@<3.3.18: 3.3.18
